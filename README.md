@@ -39,4 +39,11 @@ Inference was about **30× faster** with ONNX Runtime. Macro F1 remained at 0.52
 
 `NLP` `FastAPI` `ONNX Runtime` `Docker` `GitHub Actions`
 
+## Team contributions
+
+| Project | My contribution |
+| --- | --- |
+| [Credit scoring and drift monitoring](https://github.com/ovitortadeu/credit-scoring-drift-mlops) | [Built the baseline training and evaluation pipelines](https://github.com/ovitortadeu/credit-scoring-drift-mlops/pull/3) and documented the results. |
+| [Customer churn prediction](https://github.com/uDanielBispo/churn-prediction-mlp) | [Mapped the model workflow](https://github.com/uDanielBispo/churn-prediction-mlp/pull/24) and [documented how to run the project](https://github.com/uDanielBispo/churn-prediction-mlp/pull/22). |
+
 **Analytics tools** · SQL, PostgreSQL, Power BI, Excel and Power Query
